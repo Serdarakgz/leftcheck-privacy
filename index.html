@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeftCheck — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #131c31;
+      --border: #243252;
+      --text: #e6edf7;
+      --muted: #9db0ce;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 36px 0; }
+    code {
+      background: #0b1220;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="lang-nav">
+      <a href="#en">English</a>
+      <a href="#tr">Türkçe</a>
+    </nav>
+
+    <section id="en">
+      <h1>LeftCheck — Privacy Policy</h1>
+      <p class="meta">Effective Date: December 9, 2026 &middot; Package: <code>com.example.bluetoothapp</code></p>
+
+      <p>
+        <strong>LeftCheck</strong> is an offline, local-first Android utility that helps prevent you from leaving behind paired Bluetooth devices and helps locate nearby devices without GPS.
+      </p>
+
+      <h2>1. Data Collection and Sharing</h2>
+      <p>
+        LeftCheck does <strong>not</strong> collect, transmit, sell, or share any personal or sensitive user data. The app operates entirely on your device without external servers, user accounts, advertising SDKs, or third-party analytics.
+      </p>
+
+      <h2>2. Local On-Device Storage</h2>
+      <p>
+        To provide its core features, LeftCheck stores the following preferences strictly in your device's private local storage:
+      </p>
+      <ul>
+        <li>Names, MAC addresses, device categories, monitoring status, and optional custom car checklists for paired Bluetooth devices you choose to protect.</li>
+        <li>Per-device vibration alert intensity settings and temporary vehicle transit state.</li>
+      </ul>
+      <p>
+        This data stays on your device and is removed when you clear app data or uninstall LeftCheck.
+      </p>
+
+      <h2>3. Permissions Used and Why</h2>
+      <ul>
+        <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, <code>BLUETOOTH</code>):</strong> Used to list paired devices, detect disconnect/reconnect events, and read nearby Bluetooth signal strength in Signal Radar. Bluetooth scans are not used to infer or track physical location.</li>
+        <li><strong>Activity Recognition (<code>ACTIVITY_RECOGNITION</code>):</strong> Used on-device to read hardware step counter deltas after a disconnect and detect in-vehicle transit transitions to reduce false alerts. No fitness or health records are stored or transmitted.</li>
+        <li><strong>Notifications, Vibration &amp; Foreground Service (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>, <code>FOREGROUND_SERVICE_HEALTH</code>):</strong> Used to display separation alerts, car exit checklists, and short-lived active monitoring status.</li>
+        <li><strong>No Location Permissions:</strong> LeftCheck does not request GPS, fine location, coarse location, or background location permissions.</li>
+      </ul>
+
+      <h2>4. System APIs</h2>
+      <p>
+        LeftCheck uses Android system APIs and Google Play Services Activity Recognition locally on your device to receive vehicle transition events. LeftCheck has no internet backend and receives no telemetry from these APIs.
+      </p>
+
+      <h2>5. Changes and Contact</h2>
+      <p>
+        If this policy is updated in future versions of LeftCheck, the revised text will be published on this page with an updated effective date. For questions, contact the developer at: <strong>[serdar0766@icloud.com]e</strong>
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="tr" lang="tr">
+      <h1>LeftCheck — Gizlilik Politikası</h1>
+      <p class="meta">Yürürlük Tarihi: 9 Aralık 2026 &middot; Paket: <code>com.example.bluetoothapp</code></p>
+
+      <p>
+        <strong>LeftCheck</strong>, eşleştirilmiş Bluetooth cihazlarınızı bir yerde unutmanızı önlemek ve yakına düşen cihazları GPS kullanmadan bulmanıza yardımcı olmak için geliştirilmiş, çevrimdışı (local-first) çalışan bir Android yardımcı uygulamasıdır.
+      </p>
+
+      <h2>1. Veri Toplama ve Paylaşım</h2>
+      <p>
+        LeftCheck kişisel veya hassas kullanıcı verisi <strong>toplamaz, sunuculara göndermez, satmaz veya üçüncü taraflarla paylaşmaz</strong>. Uygulama tamamen cihazınız üzerinde çalışır; kullanıcı hesabı, harici sunucu, reklam SDK'sı veya analitik aracı içermez.
+      </p>
+
+      <h2>2. Cihaz İçi Yerel Depolama</h2>
+      <p>
+        Temel özelliklerin çalışması için yalnızca cihazınızın özel yerel depolama alanında şu bilgiler tutulur:
+      </p>
+      <ul>
+        <li>Koruma altına almayı seçtiğiniz eşleştirilmiş Bluetooth cihazlarının adı, MAC adresi, cihaz türü, izleme durumu ve isteğe bağlı araç çıkış kontrol listesi.</li>
+        <li>Cihaz başına seçilen titreşim uyarı seviyesi ve geçici araç içi hareket durumu.</li>
+      </ul>
+      <p>
+        Bu veriler cihazınızdan dışarı çıkmaz; uygulama verilerini temizlediğinizde veya LeftCheck'i kaldırdığınızda silinir.
+      </p>
+
+      <h2>3. Kullanılan İzinler ve Amaçları</h2>
+      <ul>
+        <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, <code>neverForLocation</code> bayraklı <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH</code>):</strong> Eşleştirilmiş cihazları listelemek, bağlantı kopma/yeniden bağlanma olaylarını algılamak ve Sinyal Radarı ekranında yakın Bluetooth sinyal gücünü okumak için kullanılır. Konum çıkarımı yapılmaz.</li>
+        <li><strong>Fiziksel Aktivite Tanıma (<code>ACTIVITY_RECOGNITION</code>):</strong> Yalnızca bağlantı koptuktan sonra donanım adım sayar farkını ölçmek ve toplu taşıma/araç yolculuğu sırasında yanlış alarmları önlemek amacıyla cihaz içinde kullanılır. Sağlık veya egzersiz kaydı saklanmaz ya da paylaşılmaz.</li>
+        <li><strong>Bildirim, Titreşim ve Ön Plan Servisi (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>, <code>FOREGROUND_SERVICE_HEALTH</code>):</strong> Unutma uyarılarını, araç çıkış listesini ve kısa süreli takip durumunu göstermek için kullanılır.</li>
+        <li><strong>Konum İzni Yoktur:</strong> LeftCheck; GPS, hassas konum, yaklaşık konum veya arka plan konum izni istemez.</li>
+      </ul>
+
+      <h2>4. Sistem API'leri</h2>
+      <p>
+        Uygulama, araç içi geçiş olaylarını almak için Android sistem API'lerini ve cihaz üzerindeki Google Play Hizmetleri Aktivite Tanıma arayüzünü yerel olarak kullanır. LeftCheck'in kendi sunucusu yoktur ve bu arayüzlerden telemetri toplamaz.
+      </p>
+
+      <h2>5. Değişiklikler ve İletişim</h2>
+      <p>
+        Bu politikada ilerleyen sürümlerde güncelleme yapılması halinde yeni metin bu sayfada güncel yürürlük tarihiyle yayınlanır. Sorularınız için geliştirici ile iletişime geçebilirsiniz: <strong>[serdar0766@icloud.com]</strong>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
